@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "206551259033",
+    "project_id": "my-pkc-project",
+    "storage_bucket": "my-pkc-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206551259033:android:80765f4037f5c6d534a508",
+        "android_client_info": {
+          "package_name": "com.vidhivath.pkc_admin"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "206551259033-rffgsh7l246k772cnmgbjl9sgmsslfk1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg4svzYOaIpq5je-EaBjjTuMrhQz2bvas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "206551259033-rffgsh7l246k772cnmgbjl9sgmsslfk1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "206551259033-rcq1am9fo4qm3h47gd0qgf4ef7vl1vui.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vidhivath.pkcClasses"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206551259033:android:9b0913783c53878a34a508",
+        "android_client_info": {
+          "package_name": "com.vidhivath.pkc_classes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "206551259033-10mu8tma932doviaiejuv1nk6pvf5nbb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vidhivath.pkc_classes",
+            "certificate_hash": "e1429f5a78399dfb5b49cee62f75938f6e619cff"
+          }
+        },
+        {
+          "client_id": "206551259033-rffgsh7l246k772cnmgbjl9sgmsslfk1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBg4svzYOaIpq5je-EaBjjTuMrhQz2bvas"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "206551259033-rffgsh7l246k772cnmgbjl9sgmsslfk1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "206551259033-rcq1am9fo4qm3h47gd0qgf4ef7vl1vui.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.vidhivath.pkcClasses"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
